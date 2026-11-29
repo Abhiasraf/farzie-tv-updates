@@ -1,7 +1,7 @@
 {
-  "versionCode": 107,
-  "versionName": "8.0",
-  "sha256": "99a9bd63cba67a3de470748bd4e8cf3b075ac9decd698db634993c4120bfbf29",
-  "notes": "Redesigned Search (Obsidian Liquid Glass keyboard dock, Popular in 2026 feed, fuzzy search) & Episode Details (16:9 Apple TV+ cards, segmented season picker, Hero Torrent button) · Zero-WebView Kaizoku & Einthusan direct streams + automatic WebView-to-ExoPlayer HLS handoff · Faster Torrent startup with active-source checkmark · Sports Hub now always puts Live games first · Automatic Live TV failover on kicked/stuttering streams · Major ANR, GC, and freeze fixes across Settings, Details, and Live TV",
-  "apk": "https://raw.githubusercontent.com/abhiasraf/farzie-tv-updates/main/asraf/AsrafTV-8.0.apk"
+  "versionCode": 108,
+  "versionName": "8.1",
+  "sha256": "7ceb655caba783a38f2eb472a14638f42a5e44254ca09d4ca6fbb4c93c67c2bb",
+  "notes": "Live TV Sports Hub upgrades — Premier League live matches ranked #1, cleaner EPG-verified channel matching with expanded global broadcasters (Premier League, Bundesliga, Serie A, Championship, Champions League, LaLiga), continent-prefixed UK/US/IN/ZA categories now preserved, and instant failover on busy HTTP 406/511 accounts · Live ESPN match updates on the fullscreen player (goals with team tags, red cards, cricket batters/bowlers/chase, NBA leaders) · Upgraded Football & Cricket scorecards with pitch player goal/card badges, yellow/red cards, possession/shots stats, Cricket Run Rate, 4s/6s, SR, and Economy · Centered Choose Source modal with clean clipping, manual source override fix, and red ✕ badges on failed servers",
+  "apk": "https://raw.githubusercontent.com/abhiasraf/farzie-tv-updates/main/asraf/AsrafTV-8.1.apk"
 }
