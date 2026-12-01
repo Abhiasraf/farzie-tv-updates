@@ -1,7 +1,7 @@
 {
-  "versionCode": 120,
-  "versionName": "8.13",
-  "sha256": "dfdd27a0100e4b1aa88be44970c7abf605df3c32c46eb94f757da4288cbd43e1",
-  "notes": "Dynamic context-colored focus halo across Home, Details & Sports Hub (adapts to every show, movie & live match) · Recent-only AI Picks (2021+ releases, no more old recommendations) · Hold OK on any Season tab to mark the full season as watched or unwatched · Latest-season trailers now appear first on TV show pages · Sleek Play button matching Torrent & My List pills · Fixed Hold-OK focus jump (marking watched or liking stays right on your card) & eliminated episode scroll freeze · Home polish: subtle glass card rims, luminous ● New Episode badge, tucked Continue Watching Resume pill with crisp white progress bar, glass clock pill & auto-receding top bar",
-  "apk": "https://raw.githubusercontent.com/abhiasraf/farzie-tv-updates/main/asraf/AsrafTV-8.13.apk"
+  "versionCode": 121,
+  "versionName": "8.14",
+  "sha256": "b7fcfb40ef8d23f58cea24446a2b97cc340d1e57833f8581ff8ee609a119a2e7",
+  "notes": "SweetFox UHD player sources (VidQueen, VidGold, VidRift, Cinezo, VidBolt) added at the top of the server list · Sports Hub overhaul: unified 3-capsule Liquid Glass dock, Favorite Teams (★ Teams), 2–4 Game Multi-View with instant D-pad audio switching & full-screen pop, Live Match Floating Score Pill while watching movies/shows (only for favorite teams), Football & Cricket Standings/Rankings (Champions League, Premier League, Europa, La Liga, Serie A, Ligue 1, Süper Lig, Championship, Top 20 FIFA & ICC Test/ODI/T20I with dynamic team colors), International Football matches, major-only Cricket filter & crisp Cricket team logos · Aggregated taste-profile AI Picks (2021+ releases with crisp vibe tags) · Recently Aired tracks Watched & Liked shows silently (without cluttering My List) · Redesigned Liquid Glass Live TV My Accounts screen · Chromecast performance optimizations (Glide memory/disk cache tuning, expanded RecyclerView pools, lean Multi-View buffers)",
+  "apk": "https://raw.githubusercontent.com/abhiasraf/farzie-tv-updates/main/asraf/AsrafTV-8.14.apk"
 }

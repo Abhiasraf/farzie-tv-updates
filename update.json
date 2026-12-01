@@ -1,7 +1,7 @@
 {
-  "versionCode": 59,
-  "versionName": "6.7",
-  "sha256": "032fab2b8c613a77f10632d9a19e34bec72188dd281c88c23030f2e377e4e7b6",
-  "notes": "Dynamic context-colored focus halo across Home, Details & Sports Hub (adapts to every show, movie & live match) · Recent-only AI Picks (2021+ releases, no more old recommendations) · Hold OK on any Season tab to mark the full season as watched or unwatched · Latest-season trailers now appear first on TV show pages · Sleek Play button matching Torrent & My List pills · Fixed Hold-OK focus jump (marking watched or liking stays right on your card) & eliminated episode scroll freeze · Home polish: subtle glass card rims, luminous ● New Episode badge, tucked Continue Watching Resume pill with crisp white progress bar, glass clock pill & auto-receding top bar",
-  "apk": "https://raw.githubusercontent.com/abhiasraf/farzie-tv-updates/main/apk/FarzieTV-6.7.apk"
+  "versionCode": 60,
+  "versionName": "6.8",
+  "sha256": "9d3535a530008807d2e50726f8b9b6b47136bc64614dac1811d34ea64f60f21d",
+  "notes": "SweetFox UHD player sources (VidQueen, VidGold, VidRift, Cinezo, VidBolt) added at the top of the server list · Sports Hub overhaul: unified 3-capsule Liquid Glass dock, Favorite Teams (★ Teams), 2–4 Game Multi-View with instant D-pad audio switching & full-screen pop, Live Match Floating Score Pill while watching movies/shows (only for favorite teams), Football & Cricket Standings/Rankings (Champions League, Premier League, Europa, La Liga, Serie A, Ligue 1, Süper Lig, Championship, Top 20 FIFA & ICC Test/ODI/T20I with dynamic team colors), International Football matches, major-only Cricket filter & crisp Cricket team logos · Aggregated taste-profile AI Picks (2021+ releases with crisp vibe tags) · Recently Aired tracks Watched & Liked shows silently (without cluttering My List) · Redesigned Liquid Glass Live TV My Accounts screen · Chromecast performance optimizations (Glide memory/disk cache tuning, expanded RecyclerView pools, lean Multi-View buffers)",
+  "apk": "https://raw.githubusercontent.com/abhiasraf/farzie-tv-updates/main/apk/FarzieTV-6.8.apk"
 }
