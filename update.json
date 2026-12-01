@@ -1,7 +1,7 @@
 {
-  "versionCode": 54,
-  "versionName": "6.2",
-  "sha256": "7cbb08f1c4350b8b2abce9545ecdb8e00947141455f52fbdc7b21551e67c1403",
-  "notes": "Personalized AI Picks for Shows & Movies (based on Watch History & My List, with clean \"Like \u2026\" labels) \u00b7 Hold OK on any show or movie card anywhere to Add/Remove My List or Mark as Watched (staying right where you are without scrolling back up) \u00b7 New Watched History row at the bottom of My List \u00b7 Marking a show watched marks all aired episodes watched; bingeing 2+ episodes mid-season auto-marks earlier episodes in that season \u00b7 Hold OK on any episode in Season 2+ to Mark Previous Seasons as Watched \u00b7 Sports Hub & Live TV upgrades, Player Quality sheet, and torrent & subtitle improvements",
-  "apk": "https://raw.githubusercontent.com/abhiasraf/farzie-tv-updates/main/apk/FarzieTV-6.2.apk"
+  "versionCode": 55,
+  "versionName": "6.3",
+  "sha256": "724baed7cd044bd67b9945652e4b37ed43cd3739dc93d37df9bedceaff2d3508",
+  "notes": "Personalized AI Picks for Shows & Movies (based on Watch History & My List, with clean \u201cLike \u2026\u201d labels) \u2014 now featured on the Home Hero too \u00b7 Hold OK on any show or movie card anywhere to Add/Remove My List or Mark as Watched (staying right where you are without scrolling back up) \u00b7 New Watched History row at the bottom of My List \u00b7 Marking a show watched marks all aired episodes watched; bingeing 2+ episodes mid-season auto-marks earlier episodes in that season \u00b7 Hold OK on any episode in Season 2+ to Mark Previous Seasons as Watched \u00b7 Sports Hub & Live TV upgrades (ambient team-color glow, broadcast idle preview), Player Quality sheet, and torrent & subtitle improvements \u00b7 UI & Chromecast remote polish: system-wide glowing focus selector, Home top-right clock, context-aware Profile menu, cleaner Search grid, and smoother remote navigation in Search & Episodes",
+  "apk": "https://raw.githubusercontent.com/abhiasraf/farzie-tv-updates/main/apk/FarzieTV-6.3.apk"
 }
