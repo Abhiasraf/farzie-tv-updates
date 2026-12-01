@@ -1,7 +1,7 @@
 {
-  "versionCode": 53,
-  "versionName": "6.1",
-  "sha256": "3c56955206ca8abf01de7439e98d6b2a6d9c849a53905b729cda2b4addd0a6d3",
-  "notes": "Personalized AI Picks for Shows & Movies based on your Watch History and My List · Upgraded Sports Hub & Live TV (faster failover, 5-min cool-off on busy IPTV accounts, background indexing paused during playback, upcoming Cricket fixtures, and full Obsidian Liquid Glass Cricket & Football scorecards) · New Player Quality selector sheet, smarter torrent & subtitle handling, and automatic expiring image cache",
-  "apk": "https://raw.githubusercontent.com/abhiasraf/farzie-tv-updates/main/apk/FarzieTV-6.1.apk"
+  "versionCode": 54,
+  "versionName": "6.2",
+  "sha256": "7cbb08f1c4350b8b2abce9545ecdb8e00947141455f52fbdc7b21551e67c1403",
+  "notes": "Personalized AI Picks for Shows & Movies (based on Watch History & My List, with clean \"Like \u2026\" labels) \u00b7 Hold OK on any show or movie card anywhere to Add/Remove My List or Mark as Watched (staying right where you are without scrolling back up) \u00b7 New Watched History row at the bottom of My List \u00b7 Marking a show watched marks all aired episodes watched; bingeing 2+ episodes mid-season auto-marks earlier episodes in that season \u00b7 Hold OK on any episode in Season 2+ to Mark Previous Seasons as Watched \u00b7 Sports Hub & Live TV upgrades, Player Quality sheet, and torrent & subtitle improvements",
+  "apk": "https://raw.githubusercontent.com/abhiasraf/farzie-tv-updates/main/apk/FarzieTV-6.2.apk"
 }

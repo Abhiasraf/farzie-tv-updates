@@ -1,7 +1,7 @@
 {
-  "versionCode": 108,
-  "versionName": "8.1",
-  "sha256": "7ceb655caba783a38f2eb472a14638f42a5e44254ca09d4ca6fbb4c93c67c2bb",
-  "notes": "Live TV Sports Hub upgrades — Premier League live matches ranked #1, cleaner EPG-verified channel matching with expanded global broadcasters (Premier League, Bundesliga, Serie A, Championship, Champions League, LaLiga), continent-prefixed UK/US/IN/ZA categories now preserved, and instant failover on busy HTTP 406/511 accounts · Live ESPN match updates on the fullscreen player (goals with team tags, red cards, cricket batters/bowlers/chase, NBA leaders) · Upgraded Football & Cricket scorecards with pitch player goal/card badges, yellow/red cards, possession/shots stats, Cricket Run Rate, 4s/6s, SR, and Economy · Centered Choose Source modal with clean clipping, manual source override fix, and red ✕ badges on failed servers",
-  "apk": "https://raw.githubusercontent.com/abhiasraf/farzie-tv-updates/main/asraf/AsrafTV-8.1.apk"
+  "versionCode": 115,
+  "versionName": "8.8",
+  "sha256": "e1419858187fb5d95763e1b4ffc56cdf8268ae43e560c18a75a146f40a217fb5",
+  "notes": "Personalized AI Picks for Shows & Movies (based on Watch History & My List, with clean \"Like \u2026\" labels) \u00b7 Hold OK on any show or movie card anywhere to Add/Remove My List or Mark as Watched (staying right where you are without scrolling back up) \u00b7 New Watched History row at the bottom of My List \u00b7 Marking a show watched marks all aired episodes watched; bingeing 2+ episodes mid-season auto-marks earlier episodes in that season \u00b7 Hold OK on any episode in Season 2+ to Mark Previous Seasons as Watched \u00b7 Sports Hub & Live TV upgrades, Player Quality sheet, and torrent & subtitle improvements",
+  "apk": "https://raw.githubusercontent.com/abhiasraf/farzie-tv-updates/main/asraf/AsrafTV-8.8.apk"
 }
