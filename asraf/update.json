@@ -1,7 +1,7 @@
 {
-  "versionCode": 116,
-  "versionName": "8.9",
-  "sha256": "1785101e0500f5acf771411673806659e506a407246219de9f007e32ccb71014",
-  "notes": "Personalized AI Picks for Shows & Movies (based on Watch History & My List, with clean \u201cLike \u2026\u201d labels) \u2014 now featured on the Home Hero too \u00b7 Hold OK on any show or movie card anywhere to Add/Remove My List or Mark as Watched (staying right where you are without scrolling back up) \u00b7 New Watched History row at the bottom of My List \u00b7 Marking a show watched marks all aired episodes watched; bingeing 2+ episodes mid-season auto-marks earlier episodes in that season \u00b7 Hold OK on any episode in Season 2+ to Mark Previous Seasons as Watched \u00b7 Sports Hub & Live TV upgrades (ambient team-color glow, broadcast idle preview), Player Quality sheet, and torrent & subtitle improvements \u00b7 UI & Chromecast remote polish: system-wide glowing focus selector, Home top-right clock, context-aware Profile menu, cleaner Search grid, and smoother remote navigation in Search & Episodes",
-  "apk": "https://raw.githubusercontent.com/abhiasraf/farzie-tv-updates/main/asraf/AsrafTV-8.9.apk"
+  "versionCode": 117,
+  "versionName": "8.10",
+  "sha256": "fad5805756e87240ff03319b92cbfe655b62002654666e3af1b8786d84827056",
+  "notes": "Personalized AI Picks for Shows & Movies (based on Watch History, My List & \ud83d\udc4d/\ud83d\udc4e feedback, with clean \u201cLike \u2026\u201d labels) \u2014 now featured on the Home Hero too \u00b7 Hold OK on any show or movie card anywhere to Add/Remove My List, Mark as Watched / Remove from Watched History, or Like/Dislike for AI Picks (staying right where you are without scrolling back up) \u00b7 New Watched History row at the bottom of My List \u00b7 Marking a show watched marks all aired episodes watched; bingeing 2+ episodes mid-season auto-marks earlier episodes in that season \u00b7 Hold OK on any episode in Season 2+ to Mark Previous Seasons as Watched \u00b7 Sports Hub & Live TV upgrades (ambient team-color glow, broadcast idle preview), Player Quality sheet, and torrent & subtitle improvements \u00b7 UI & Chromecast remote polish: system-wide glowing focus selector, Home top-right clock, context-aware Profile menu, cleaner Search grid, and smoother remote navigation in Search & Episodes",
+  "apk": "https://raw.githubusercontent.com/abhiasraf/farzie-tv-updates/main/asraf/AsrafTV-8.10.apk"
 }
