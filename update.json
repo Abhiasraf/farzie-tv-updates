@@ -1,7 +1,7 @@
 {
-  "versionCode": 52,
-  "versionName": "6.0",
-  "sha256": "627a92d85cff810c466d428e01bff6715b1b694e93f378ccbcb8b6f8d577f0fc",
-  "notes": "Redesigned Search (Obsidian Liquid Glass keyboard dock, Popular in 2026 feed, fuzzy search) & Episode Details (16:9 Apple TV+ cards, segmented season picker, Hero Torrent button) · Redesigned Live TV & Sports Hub (Live games always first, Smart Event Matcher, Football line-ups, Cricket Match Summary, Basketball Box Score, and automatic failover on stuttering streams) · Zero-WebView Kaizoku & Einthusan direct streams + automatic HLS native player handoff · Faster Torrent startup with active-source checkmark · Major ANR and freeze fixes across Settings, Details, and Live TV",
-  "apk": "https://raw.githubusercontent.com/abhiasraf/farzie-tv-updates/main/apk/FarzieTV-6.0.apk"
+  "versionCode": 53,
+  "versionName": "6.1",
+  "sha256": "3c56955206ca8abf01de7439e98d6b2a6d9c849a53905b729cda2b4addd0a6d3",
+  "notes": "Personalized AI Picks for Shows & Movies based on your Watch History and My List · Upgraded Sports Hub & Live TV (faster failover, 5-min cool-off on busy IPTV accounts, background indexing paused during playback, upcoming Cricket fixtures, and full Obsidian Liquid Glass Cricket & Football scorecards) · New Player Quality selector sheet, smarter torrent & subtitle handling, and automatic expiring image cache",
+  "apk": "https://raw.githubusercontent.com/abhiasraf/farzie-tv-updates/main/apk/FarzieTV-6.1.apk"
 }
