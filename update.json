@@ -1,7 +1,7 @@
 {
-  "versionCode": 58,
-  "versionName": "6.6",
-  "sha256": "1ebfb3d9b8c56f5a7e19ae0cc144edff4052189223fdaeb510857845391e9e8e",
-  "notes": "Personalized AI Picks for Shows & Movies (based on Watch History, My List & 👍/👎 feedback, with clean “Like …” labels) — now featured on the Home Hero with AI Pick & New Episode badges · Hold OK on any show or movie card anywhere to Add/Remove My List, Mark as Watched / Remove from Watched History, or Like/Dislike for AI Picks (staying right where you are without scrolling back up) · New Watched History row at the bottom of My List · Marking a show watched marks all aired episodes watched; bingeing 2+ episodes mid-season auto-marks earlier episodes in that season · Hold OK on any episode in Season 2+ to Mark Previous Seasons as Watched · Sports Hub & Live TV upgrades: real 24/7 broadcasters prioritized ahead of empty event slots, compact seamless hero, locked D-pad navigation & focus preservation, Player Quality sheet, and torrent & subtitle improvements · Home & Chromecast remote polish: smart Resume/Rewatch Hero button, animated Hero progress bar, crisp PNG logos, row spotlight & counters, marquee titles, glowing white cursor with colored active tabs, Home top-right clock, and smoother Search & Episode navigation",
-  "apk": "https://raw.githubusercontent.com/abhiasraf/farzie-tv-updates/main/apk/FarzieTV-6.6.apk"
+  "versionCode": 59,
+  "versionName": "6.7",
+  "sha256": "032fab2b8c613a77f10632d9a19e34bec72188dd281c88c23030f2e377e4e7b6",
+  "notes": "Dynamic context-colored focus halo across Home, Details & Sports Hub (adapts to every show, movie & live match) · Recent-only AI Picks (2021+ releases, no more old recommendations) · Hold OK on any Season tab to mark the full season as watched or unwatched · Latest-season trailers now appear first on TV show pages · Sleek Play button matching Torrent & My List pills · Fixed Hold-OK focus jump (marking watched or liking stays right on your card) & eliminated episode scroll freeze · Home polish: subtle glass card rims, luminous ● New Episode badge, tucked Continue Watching Resume pill with crisp white progress bar, glass clock pill & auto-receding top bar",
+  "apk": "https://raw.githubusercontent.com/abhiasraf/farzie-tv-updates/main/apk/FarzieTV-6.7.apk"
 }
