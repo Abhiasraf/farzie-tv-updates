@@ -1,7 +1,7 @@
 {
-  "versionCode": 117,
-  "versionName": "8.10",
-  "sha256": "6c8fb62ef425218ccdc89de0226b9d5b13ff12a26900a9e283b6b70221144991",
-  "notes": "Personalized AI Picks for Shows & Movies (based on Watch History, My List & 👍/👎 feedback, with clean “Like …” labels) — now featured on the Home Hero too · Hold OK on any show or movie card anywhere to Add/Remove My List, Mark as Watched / Remove from Watched History, or Like/Dislike for AI Picks (staying right where you are without scrolling back up) · New Watched History row at the bottom of My List · Marking a show watched marks all aired episodes watched; bingeing 2+ episodes mid-season auto-marks earlier episodes in that season · Hold OK on any episode in Season 2+ to Mark Previous Seasons as Watched · Sports Hub & Live TV upgrades (ambient team-color glow, broadcast idle preview), Player Quality sheet, and torrent & subtitle improvements · UI & Chromecast remote polish: system-wide glowing focus selector, Home top-right clock, context-aware Profile menu, cleaner Search grid, and smoother remote navigation in Search & Episodes",
-  "apk": "https://raw.githubusercontent.com/abhiasraf/farzie-tv-updates/main/asraf/AsrafTV-8.10.apk"
+  "versionCode": 118,
+  "versionName": "8.11",
+  "sha256": "7d7bf0bf89d4c55e9ae62435ad09289683f4cd19c6890f693746c83d21cf3650",
+  "notes": "Personalized AI Picks for Shows & Movies (based on Watch History, My List & 👍/👎 feedback, with clean “Like …” labels) — now featured on the Home Hero with AI Pick & New Episode badges · Hold OK on any show or movie card anywhere to Add/Remove My List, Mark as Watched / Remove from Watched History, or Like/Dislike for AI Picks (staying right where you are without scrolling back up) · New Watched History row at the bottom of My List · Marking a show watched marks all aired episodes watched; bingeing 2+ episodes mid-season auto-marks earlier episodes in that season · Hold OK on any episode in Season 2+ to Mark Previous Seasons as Watched · Sports Hub & Live TV upgrades (ambient team-color glow, broadcast idle preview), Player Quality sheet, and torrent & subtitle improvements · Home & Chromecast remote polish: smart Resume/Rewatch Hero button, animated Hero progress bar, crisp PNG logos, row spotlight & counters, focused-card info bar, marquee titles, glowing focus selector, Home top-right clock, and smoother Search & Episode navigation",
+  "apk": "https://raw.githubusercontent.com/abhiasraf/farzie-tv-updates/main/asraf/AsrafTV-8.11.apk"
 }

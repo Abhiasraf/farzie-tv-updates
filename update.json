@@ -1,7 +1,7 @@
 {
-  "versionCode": 56,
-  "versionName": "6.4",
-  "sha256": "8e16cca01be15a633fedf877e52534735acc8e29d1d1fb973e853d3de0bad8fe",
-  "notes": "Personalized AI Picks for Shows & Movies (based on Watch History, My List & 👍/👎 feedback, with clean “Like …” labels) — now featured on the Home Hero too · Hold OK on any show or movie card anywhere to Add/Remove My List, Mark as Watched / Remove from Watched History, or Like/Dislike for AI Picks (staying right where you are without scrolling back up) · New Watched History row at the bottom of My List · Marking a show watched marks all aired episodes watched; bingeing 2+ episodes mid-season auto-marks earlier episodes in that season · Hold OK on any episode in Season 2+ to Mark Previous Seasons as Watched · Sports Hub & Live TV upgrades (ambient team-color glow, broadcast idle preview), Player Quality sheet, and torrent & subtitle improvements · UI & Chromecast remote polish: system-wide glowing focus selector, Home top-right clock, context-aware Profile menu, cleaner Search grid, and smoother remote navigation in Search & Episodes",
-  "apk": "https://raw.githubusercontent.com/abhiasraf/farzie-tv-updates/main/apk/FarzieTV-6.4.apk"
+  "versionCode": 57,
+  "versionName": "6.5",
+  "sha256": "18e1769d240566171eb8ee3d3aec4d7b785aa77e401cb1660d5ada365b3fcc95",
+  "notes": "Personalized AI Picks for Shows & Movies (based on Watch History, My List & 👍/👎 feedback, with clean “Like …” labels) — now featured on the Home Hero with AI Pick & New Episode badges · Hold OK on any show or movie card anywhere to Add/Remove My List, Mark as Watched / Remove from Watched History, or Like/Dislike for AI Picks (staying right where you are without scrolling back up) · New Watched History row at the bottom of My List · Marking a show watched marks all aired episodes watched; bingeing 2+ episodes mid-season auto-marks earlier episodes in that season · Hold OK on any episode in Season 2+ to Mark Previous Seasons as Watched · Sports Hub & Live TV upgrades (ambient team-color glow, broadcast idle preview), Player Quality sheet, and torrent & subtitle improvements · Home & Chromecast remote polish: smart Resume/Rewatch Hero button, animated Hero progress bar, crisp PNG logos, row spotlight & counters, focused-card info bar, marquee titles, glowing focus selector, Home top-right clock, and smoother Search & Episode navigation",
+  "apk": "https://raw.githubusercontent.com/abhiasraf/farzie-tv-updates/main/apk/FarzieTV-6.5.apk"
 }
