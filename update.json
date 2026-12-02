@@ -1,7 +1,7 @@
 {
-  "versionCode": 62,
-  "versionName": "6.10",
-  "sha256": "41b8cf02f1dc6e0e1469ff2ed6e8950329e3e6254d6fe7ee22ab25f41e4163e2",
-  "notes": "Chromecast with Google TV (HD & 4K) hardware optimization pass: 45% smaller APK (68 MB → 37 MB, ARM-only), startup storage & cache hygiene, low-RAM Glide & ExoPlayer buffer caps, adaptive 1080p60/HDR/HDMI-audio stream ranking, MPEG-DASH (.mpd) & MediaSession support · Smoother 2–4 Game Multi-View with true 16:9 broadcast framing, Amlogic low-latency decoding, 30fps background tile pacing, and full Hold-OK source picker · Voice Search key in Search, scrollable My Accounts editor, D-pad Scorecard scrolling, and WebView crash protection",
-  "apk": "https://raw.githubusercontent.com/abhiasraf/farzie-tv-updates/main/apk/FarzieTV-6.10.apk"
+  "versionCode": 63,
+  "versionName": "6.11",
+  "sha256": "2db2da93718fe08820b661e3134833f957f16e3dd2ddbda485a73fca0e28b316",
+  "notes": "Hotfix for Chromecast UI responsiveness: delayed startup eMMC cache cleanup by 30s to eliminate main-thread SharedPreferences/fsync stalls · Capped Glide hero/details logos & backdrops so 4K TVs never decode oversized wrap_content bitmaps · Includes all 6.10 Chromecast HD/4K optimizations & Multi-View upgrades",
+  "apk": "https://raw.githubusercontent.com/abhiasraf/farzie-tv-updates/main/apk/FarzieTV-6.11.apk"
 }
