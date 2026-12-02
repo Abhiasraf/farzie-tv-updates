@@ -1,7 +1,7 @@
 {
-  "versionCode": 121,
-  "versionName": "8.14",
-  "sha256": "b7fcfb40ef8d23f58cea24446a2b97cc340d1e57833f8581ff8ee609a119a2e7",
-  "notes": "SweetFox UHD player sources (VidQueen, VidGold, VidRift, Cinezo, VidBolt) added at the top of the server list · Sports Hub overhaul: unified 3-capsule Liquid Glass dock, Favorite Teams (★ Teams), 2–4 Game Multi-View with instant D-pad audio switching & full-screen pop, Live Match Floating Score Pill while watching movies/shows (only for favorite teams), Football & Cricket Standings/Rankings (Champions League, Premier League, Europa, La Liga, Serie A, Ligue 1, Süper Lig, Championship, Top 20 FIFA & ICC Test/ODI/T20I with dynamic team colors), International Football matches, major-only Cricket filter & crisp Cricket team logos · Aggregated taste-profile AI Picks (2021+ releases with crisp vibe tags) · Recently Aired tracks Watched & Liked shows silently (without cluttering My List) · Redesigned Liquid Glass Live TV My Accounts screen · Chromecast performance optimizations (Glide memory/disk cache tuning, expanded RecyclerView pools, lean Multi-View buffers)",
-  "apk": "https://raw.githubusercontent.com/abhiasraf/farzie-tv-updates/main/asraf/AsrafTV-8.14.apk"
+  "versionCode": 131,
+  "versionName": "8.24",
+  "sha256": "87b0cfeb1f1bea21a57b3243d62e20fdb8687c9c66a84910524ea0377d30bde8",
+  "notes": "10 direct zero-WebView stream aggregators with direct-first playback priority & deduplicated server list · Expanded torrent indexers & faster torrent streaming engine · Major AI Picks upgrades: whole-taste profile aggregation across all watched/saved/liked titles, OpenRouter free-model fallback when Gemini is busy, live “Updating AI Picks” indicator, instant like/dislike learning (disliked titles never return), and automatic top-ups · Sports Hub overhaul: unified 3-capsule Liquid Glass dock, Favorite Teams, 2–4 Game Multi-View, Live Match Floating Score Pill, Football & Cricket Standings/Rankings, International Football & major-only Cricket with crisp team logos · Chromecast performance & memory optimizations",
+  "apk": "https://raw.githubusercontent.com/abhiasraf/farzie-tv-updates/main/asraf/AsrafTV-8.24.apk"
 }
