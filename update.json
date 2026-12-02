@@ -1,7 +1,7 @@
 {
-  "versionCode": 61,
-  "versionName": "6.9",
-  "sha256": "620c95fb9aba855bdc32c17bc3950d5fec552075fb25083ec037dca55c37d627",
-  "notes": "10 direct zero-WebView stream aggregators with direct-first playback priority & deduplicated server list · Expanded torrent indexers & faster torrent streaming engine · Major AI Picks upgrades: whole-taste profile aggregation across all watched/saved/liked titles, OpenRouter free-model fallback when Gemini is busy, live “Updating AI Picks” indicator, instant like/dislike learning (disliked titles never return), and automatic top-ups · Sports Hub overhaul: unified 3-capsule Liquid Glass dock, Favorite Teams, 2–4 Game Multi-View, Live Match Floating Score Pill, Football & Cricket Standings/Rankings, International Football & major-only Cricket with crisp team logos · Chromecast performance & memory optimizations",
-  "apk": "https://raw.githubusercontent.com/abhiasraf/farzie-tv-updates/main/apk/FarzieTV-6.9.apk"
+  "versionCode": 62,
+  "versionName": "6.10",
+  "sha256": "41b8cf02f1dc6e0e1469ff2ed6e8950329e3e6254d6fe7ee22ab25f41e4163e2",
+  "notes": "Chromecast with Google TV (HD & 4K) hardware optimization pass: 45% smaller APK (68 MB → 37 MB, ARM-only), startup storage & cache hygiene, low-RAM Glide & ExoPlayer buffer caps, adaptive 1080p60/HDR/HDMI-audio stream ranking, MPEG-DASH (.mpd) & MediaSession support · Smoother 2–4 Game Multi-View with true 16:9 broadcast framing, Amlogic low-latency decoding, 30fps background tile pacing, and full Hold-OK source picker · Voice Search key in Search, scrollable My Accounts editor, D-pad Scorecard scrolling, and WebView crash protection",
+  "apk": "https://raw.githubusercontent.com/abhiasraf/farzie-tv-updates/main/apk/FarzieTV-6.10.apk"
 }
