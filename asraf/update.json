@@ -1,7 +1,7 @@
 {
-  "versionCode": 138,
-  "versionName": "8.31",
-  "sha256": "c6b66390b73c95912d3471f843c2c5695a2808cde2c7a68bd4a121e4c2ed0e50",
-  "notes": "Full Midnight Obsidian + Apple Liquid Glass redesign across Home, Details, Search, Sports Hub, Live TV Guide & Players · Smooth shrinking floating top bar · Prime Video–style X-Ray on Pause · 2-column Subtitles & Audio modal · 50s Up Next with Keep Watching bypass & remote-accessible Skip Intro/Recap · Gemini-first AI Similar Titles & Cast Filmography · Fixed Continue vs. Up Next mismatch · Faster parallel stream verification",
-  "apk": "https://raw.githubusercontent.com/abhiasraf/farzie-tv-updates/main/asraf/AsrafTV-8.31.apk"
+  "versionCode": 139,
+  "versionName": "8.32",
+  "sha256": "2c005c1f8ab5ee65637ed5cb43bfe112b8f9938e9339c844e5a404b47eb11020",
+  "notes": "Frameless, compact cinematic Home Hero with strengthened backdrop vignette · Fixed Continue Watching row clipping at the bottom edge",
+  "apk": "https://raw.githubusercontent.com/abhiasraf/farzie-tv-updates/main/asraf/AsrafTV-8.32.apk"
 }
