@@ -1,7 +1,7 @@
 {
-  "versionCode": 139,
-  "versionName": "8.32",
-  "sha256": "2c005c1f8ab5ee65637ed5cb43bfe112b8f9938e9339c844e5a404b47eb11020",
-  "notes": "Frameless, compact cinematic Home Hero with strengthened backdrop vignette · Fixed Continue Watching row clipping at the bottom edge",
-  "apk": "https://raw.githubusercontent.com/abhiasraf/farzie-tv-updates/main/asraf/AsrafTV-8.32.apk"
+  "versionCode": 140,
+  "versionName": "8.33",
+  "sha256": "b3840346d6e8e6d99f324f8fd2db7efaddeacb181df64b992657df30e983d22b",
+  "notes": "Brand-new Apple Liquid Glass Asraf TV logo, banner & launcher icon in the signature Midnight Indigo, Lavender/Sky & Coral palette · Animated top-bar logo with orbiting rim comet, electric lightning strikes, pulsing AI star & glass sheen · Cinematic startup intro with shockwave rings, lightning arcs, anamorphic lens flare & floating stars · Frameless compact Home Hero & unclipped Continue Watching row",
+  "apk": "https://raw.githubusercontent.com/abhiasraf/farzie-tv-updates/main/asraf/AsrafTV-8.33.apk"
 }
