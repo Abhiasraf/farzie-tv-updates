@@ -1,7 +1,7 @@
 {
-  "versionCode": 65,
-  "versionName": "6.13",
-  "sha256": "819a7d9402a25364e2cb596a8642ec33bf1dd3beab5cd0674e86c867220c2397",
-  "notes": "Full Midnight Obsidian + Apple Liquid Glass redesign across Home, Details, Search, Sports Hub, Live TV Guide & Players · Frameless, compact cinematic Home Hero & unclipped Continue Watching row · Razor-sharp HD logo with gentle heartbeat animation · Smooth shrinking floating top bar · Prime Video–style X-Ray on Pause · 2-column Subtitles & Audio modal · 50s Up Next with Keep Watching bypass & remote-accessible Skip Intro/Recap · Gemini-first AI Similar Titles & Cast Filmography · Fixed Continue vs. Up Next mismatch · Faster parallel stream verification",
-  "apk": "https://raw.githubusercontent.com/abhiasraf/farzie-tv-updates/main/apk/FarzieTV-6.13.apk"
+  "versionCode": 66,
+  "versionName": "6.14",
+  "sha256": "c84ae296a092eb3458d1f4cb96bb811480245e4b2df29385bc3dcfe1385a2ec6",
+  "notes": "Brand-new Apple Liquid Glass Farzie TV logo, banner & launcher icon · Electric heart lightning, gentle synced heartbeat, crystal glint & glass sheen animation · Animated floating hearts startup intro · Frameless compact Home Hero & unclipped Continue Watching row · Full Midnight Obsidian + Liquid Glass redesign",
+  "apk": "https://raw.githubusercontent.com/abhiasraf/farzie-tv-updates/main/apk/FarzieTV-6.14.apk"
 }
