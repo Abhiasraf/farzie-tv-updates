@@ -1,7 +1,7 @@
 {
-  "versionCode": 63,
-  "versionName": "6.11",
-  "sha256": "2db2da93718fe08820b661e3134833f957f16e3dd2ddbda485a73fca0e28b316",
-  "notes": "Hotfix for Chromecast UI responsiveness: delayed startup eMMC cache cleanup by 30s to eliminate main-thread SharedPreferences/fsync stalls · Capped Glide hero/details logos & backdrops so 4K TVs never decode oversized wrap_content bitmaps · Includes all 6.10 Chromecast HD/4K optimizations & Multi-View upgrades",
-  "apk": "https://raw.githubusercontent.com/abhiasraf/farzie-tv-updates/main/apk/FarzieTV-6.11.apk"
+  "versionCode": 64,
+  "versionName": "6.12",
+  "sha256": "97492df113cbfbbee99fca865ab75868e0ecddd2b015edfd514ae49e8d2b6986",
+  "notes": "Full Midnight Obsidian + Apple Liquid Glass redesign across Home, Details, Search, Sports Hub, Live TV Guide & Players · Razor-sharp HD logo with gentle heartbeat & hidden Rosy surprises · Smooth shrinking floating top bar · Prime Video–style X-Ray on Pause · 2-column Subtitles & Audio modal · 50s Up Next with Keep Watching bypass & remote-accessible Skip Intro/Recap · Gemini-first AI Similar Titles & Cast Filmography · Fixed Continue vs. Up Next mismatch · Faster parallel stream verification",
+  "apk": "https://raw.githubusercontent.com/abhiasraf/farzie-tv-updates/main/apk/FarzieTV-6.12.apk"
 }
