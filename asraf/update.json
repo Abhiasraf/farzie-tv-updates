@@ -1,7 +1,7 @@
 {
-  "versionCode": 133,
-  "versionName": "8.26",
-  "sha256": "5365ea253be9836c2b5c50c266970d107ce7cddcc3cbc64d8570905715754498",
-  "notes": "Hotfix for Chromecast UI responsiveness: delayed startup eMMC cache cleanup by 30s to eliminate main-thread SharedPreferences/fsync stalls · Capped Glide hero/details logos & backdrops so 4K TVs never decode oversized wrap_content bitmaps · Includes all 8.25 Chromecast HD/4K optimizations & Multi-View upgrades",
-  "apk": "https://raw.githubusercontent.com/abhiasraf/farzie-tv-updates/main/asraf/AsrafTV-8.26.apk"
+  "versionCode": 138,
+  "versionName": "8.31",
+  "sha256": "c6b66390b73c95912d3471f843c2c5695a2808cde2c7a68bd4a121e4c2ed0e50",
+  "notes": "Full Midnight Obsidian + Apple Liquid Glass redesign across Home, Details, Search, Sports Hub, Live TV Guide & Players · Smooth shrinking floating top bar · Prime Video–style X-Ray on Pause · 2-column Subtitles & Audio modal · 50s Up Next with Keep Watching bypass & remote-accessible Skip Intro/Recap · Gemini-first AI Similar Titles & Cast Filmography · Fixed Continue vs. Up Next mismatch · Faster parallel stream verification",
+  "apk": "https://raw.githubusercontent.com/abhiasraf/farzie-tv-updates/main/asraf/AsrafTV-8.31.apk"
 }
