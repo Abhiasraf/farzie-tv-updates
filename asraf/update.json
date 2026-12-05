@@ -1,7 +1,7 @@
 {
-  "versionCode": 143,
-  "versionName": "8.36",
-  "sha256": "076fbea5880cecefefd93c346316f2a0ec85656219dec57060fba3d75af93cec",
-  "notes": "Redesigned Sports Hub with Apple TV+ layout, reachable All Channels & tools, and fixed card positioning below Hero · Full league Standings showing all teams (36 UCL, 24 Championship, 20 PL/La Liga/Serie A) with qualification/relegation zone bars, Last 5 form badges, bottom legend & new ICC Cricket logo · Fixed bottom-right Live Score Pill during movie/show playback · All Channels now includes Football (UK Sports) & Bangladesh (T Sports) quick buttons, faster inter-server failover, and universal multi-source TV Guide (EPG) · Polished Player D-pad (individual Subtitle Size pills, Audio column focus, Fit/Zoom/Fill toggle, Sync Subtitles contrast) · Fixed D-pad top-bar bounce in All Channels/Details & Continue Watching / Watched History sync",
-  "apk": "https://raw.githubusercontent.com/abhiasraf/farzie-tv-updates/main/asraf/AsrafTV-8.36.apk"
+  "versionCode": 144,
+  "versionName": "8.37",
+  "sha256": "2cff36b9cae7058af53f9065f2d0af388fd65ea15a23174feda2a75551fc05d7",
+  "notes": "Liquid Glass source & host pickers across Sports Hub and All Channels (with duplicate host deduplication and smart default category skipping) \u00b7 Player modal focus trapping (Switch Source / Subtitles / Quality / Sync no longer leak focus to the Live Score pill) + smooth vertical fade \u00b7 Instant branded cold-start splash & luminous white focus pill on What's New dialog \u00b7 Trailer loading spinner with automatic timeout fallback \u00b7 Main series cast prioritized first in Details Cast & Crew + origin tab highlight preserved \u00b7 My List tab stays active when returning from Search \u00b7 Cleaner missing-artwork card placeholders & Search grid bottom fade \u00b7 Removed dead plyx.cc probes and capped low-RAM background refresh threads",
+  "apk": "https://raw.githubusercontent.com/abhiasraf/farzie-tv-updates/main/asraf/AsrafTV-8.37.apk"
 }
