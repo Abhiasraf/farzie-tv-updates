@@ -1,7 +1,7 @@
 {
-  "versionCode": 140,
-  "versionName": "8.33",
-  "sha256": "b3840346d6e8e6d99f324f8fd2db7efaddeacb181df64b992657df30e983d22b",
-  "notes": "Brand-new Apple Liquid Glass Asraf TV logo, banner & launcher icon in the signature Midnight Indigo, Lavender/Sky & Coral palette · Animated top-bar logo with orbiting rim comet, electric lightning strikes, pulsing AI star & glass sheen · Cinematic startup intro with shockwave rings, lightning arcs, anamorphic lens flare & floating stars · Frameless compact Home Hero & unclipped Continue Watching row",
-  "apk": "https://raw.githubusercontent.com/abhiasraf/farzie-tv-updates/main/asraf/AsrafTV-8.33.apk"
+  "versionCode": 141,
+  "versionName": "8.34",
+  "sha256": "d62a99599fd0cdebaca15fd9396d1b6ed66947eae80510a5922a0a2174d193dc",
+  "notes": "Slimmer Liquid Glass player HUD & removed unused Picture Fit/Stretch button · Fixed Continue Watching episode & timestamp sync on Play Next · Play Next card now appears 1 minute before episode end · Fixed subtitle modal overflow & 1-click D-pad navigation to Sync Subtitles · Removed redundant OK labels · Raised Marked Watched & Liked library limits to 1,000 · Brighter Sports Hub dual-team backdrop with glowing team logos & monogram shields",
+  "apk": "https://raw.githubusercontent.com/abhiasraf/farzie-tv-updates/main/asraf/AsrafTV-8.34.apk"
 }
