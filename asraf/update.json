@@ -1,7 +1,7 @@
 {
-  "versionCode": 141,
-  "versionName": "8.34",
-  "sha256": "d62a99599fd0cdebaca15fd9396d1b6ed66947eae80510a5922a0a2174d193dc",
-  "notes": "Slimmer Liquid Glass player HUD & removed unused Picture Fit/Stretch button · Fixed Continue Watching episode & timestamp sync on Play Next · Play Next card now appears 1 minute before episode end · Fixed subtitle modal overflow & 1-click D-pad navigation to Sync Subtitles · Removed redundant OK labels · Raised Marked Watched & Liked library limits to 1,000 · Brighter Sports Hub dual-team backdrop with glowing team logos & monogram shields",
-  "apk": "https://raw.githubusercontent.com/abhiasraf/farzie-tv-updates/main/asraf/AsrafTV-8.34.apk"
+  "versionCode": 142,
+  "versionName": "8.35",
+  "sha256": "719c55019fd0e6e258c16e9951cf729b09d33944cf54951772fc4a775759f4d0",
+  "notes": "Torrent Sources now always appear in Switch Source (including Continue Watching, New Episodes & Play Next) · Sleeker, decluttered card long-press menu with clean dark pills, side-by-side Like/Dislike buttons, full D-pad navigation & BACK hint · Fixed self-referential AI Pick notes",
+  "apk": "https://raw.githubusercontent.com/abhiasraf/farzie-tv-updates/main/asraf/AsrafTV-8.35.apk"
 }
