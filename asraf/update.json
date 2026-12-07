@@ -1,7 +1,7 @@
 {
-  "versionCode": 144,
-  "versionName": "8.37",
-  "sha256": "2cff36b9cae7058af53f9065f2d0af388fd65ea15a23174feda2a75551fc05d7",
-  "notes": "Liquid Glass source & host pickers across Sports Hub and All Channels (with duplicate host deduplication and smart default category skipping) \u00b7 Player modal focus trapping (Switch Source / Subtitles / Quality / Sync no longer leak focus to the Live Score pill) + smooth vertical fade \u00b7 Instant branded cold-start splash & luminous white focus pill on What's New dialog \u00b7 Trailer loading spinner with automatic timeout fallback \u00b7 Main series cast prioritized first in Details Cast & Crew + origin tab highlight preserved \u00b7 My List tab stays active when returning from Search \u00b7 Cleaner missing-artwork card placeholders & Search grid bottom fade \u00b7 Removed dead plyx.cc probes and capped low-RAM background refresh threads",
-  "apk": "https://raw.githubusercontent.com/abhiasraf/farzie-tv-updates/main/asraf/AsrafTV-8.37.apk"
+  "versionCode": 162,
+  "versionName": "8.55",
+  "sha256": "aba041f57780927fbb12e0ec75987af6f1f9de0cfe27f03ab2e3e5d211b71e1f",
+  "notes": "Full YoDesi catalog & native HD playback in Search (1,100+ Bengali & Hindi daily serials from GilliTV, Indian Web Series from Hotstar/Netflix/Zee5, Pakistani dramas from DramaSpice, and Bangladeshi natoks & series from Deepto Play \u2014 newest episodes first, without cluttering Home) \u00b7 Automatic GilliTV routing for cached Indian TV shows \u00b7 Notable-events-only Live Score overlay (pops in only on Goal, Wicket, Halftime, Full Time, Quarter End) \u00b7 Web fallback player hardening (instant SSL/error failover, stall & crash recovery caps, faster startup, and Back debounce)",
+  "apk": "https://raw.githubusercontent.com/abhiasraf/farzie-tv-updates/main/asraf/AsrafTV-8.55.apk"
 }
