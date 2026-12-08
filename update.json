@@ -1,7 +1,7 @@
 {
-  "versionCode": 70,
-  "versionName": "6.18",
-  "sha256": "6a1f90fc6e4f1e3fbd50fa61f7338195cc3d5431d3c7576532e9f9b36275a912",
-  "notes": "Full YoDesi catalog & native HD playback in Search (1,100+ Bengali & Hindi daily serials from GilliTV, Indian Web Series from Hotstar/Netflix/Zee5, Pakistani dramas from DramaSpice, and Bangladeshi natoks & series from Deepto Play \u2014 newest episodes first, without cluttering Home) \u00b7 Automatic GilliTV routing for cached Indian TV shows \u00b7 Notable-events-only Live Score overlay (pops in only on Goal, Wicket, Halftime, Full Time, Quarter End) \u00b7 Web fallback player hardening (instant SSL/error failover, stall & crash recovery caps, faster startup, and Back debounce)",
-  "apk": "https://raw.githubusercontent.com/abhiasraf/farzie-tv-updates/main/apk/FarzieTV-6.18.apk"
+  "versionCode": 71,
+  "versionName": "6.19",
+  "sha256": "f383649e892ad87a64edb39a34634ac5310e316dbbafefec556c716ea0498bbe",
+  "notes": "AI Picks now analyze only her actual watched & liked shows and movies (removed hardcoded Korean/C-drama bias and added language/region proportionality) \u00b7 Sports Hub VPN fix: Football, Basketball, Match Details, and Standings now load reliably even when VPN is active \u00b7 Finished shows no longer linger in Continue Watching or Recently Aired after server host changes",
+  "apk": "https://raw.githubusercontent.com/abhiasraf/farzie-tv-updates/main/apk/FarzieTV-6.19.apk"
 }

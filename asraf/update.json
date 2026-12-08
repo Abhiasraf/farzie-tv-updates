@@ -1,7 +1,7 @@
 {
-  "versionCode": 162,
-  "versionName": "8.55",
-  "sha256": "aba041f57780927fbb12e0ec75987af6f1f9de0cfe27f03ab2e3e5d211b71e1f",
-  "notes": "Full YoDesi catalog & native HD playback in Search (1,100+ Bengali & Hindi daily serials from GilliTV, Indian Web Series from Hotstar/Netflix/Zee5, Pakistani dramas from DramaSpice, and Bangladeshi natoks & series from Deepto Play \u2014 newest episodes first, without cluttering Home) \u00b7 Automatic GilliTV routing for cached Indian TV shows \u00b7 Notable-events-only Live Score overlay (pops in only on Goal, Wicket, Halftime, Full Time, Quarter End) \u00b7 Web fallback player hardening (instant SSL/error failover, stall & crash recovery caps, faster startup, and Back debounce)",
-  "apk": "https://raw.githubusercontent.com/abhiasraf/farzie-tv-updates/main/asraf/AsrafTV-8.55.apk"
+  "versionCode": 163,
+  "versionName": "8.56",
+  "sha256": "8c561a79f427567c91d7496ddffb8877094a6c5aff67ecfca279c4e559bf354d",
+  "notes": "Sports Hub VPN fix: Football, Basketball, Match Details, and Standings now use ESPN's AWS origin (site.web.api.espn.com) so live & upcoming fixtures load reliably even when Surfshark VPN is active \u00b7 Finished shows (like Panchayat) no longer linger in Continue Watching or Recently Aired after server host changes \u00b7 Smarter AI Picks language/region matching based strictly on actual watched & liked titles",
+  "apk": "https://raw.githubusercontent.com/abhiasraf/farzie-tv-updates/main/asraf/AsrafTV-8.56.apk"
 }
