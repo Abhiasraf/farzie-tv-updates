@@ -1,7 +1,7 @@
 {
-  "versionCode": 165,
-  "versionName": "8.58",
-  "sha256": "d4247f4c558c2b2b5fd65baa50869d2cf2e89431d8733b3a7ec6a006a1d1a48d",
-  "notes": "Redesigned Cinematic Details screen: full-bleed hero artwork (no murky box), warm uppercase kicker, clean single-line editorial metadata, luminous white Play/Continue pill, and sleek dark obsidian key-value info card \u00b7 Smooth auto-scroll when pressing Down to Seasons so the Episodes row glides right into view \u00b7 Deterministic fast D-pad horizontal scrolling across episodes & seasons (no dropped focus or jank) \u00b7 Full 1-to-1 Live TV, Sports Hub, Multi-View, and MagPortal parity across Asraf TV and Farzie TV",
-  "apk": "https://raw.githubusercontent.com/abhiasraf/farzie-tv-updates/main/asraf/AsrafTV-8.58.apk"
+  "versionCode": 166,
+  "versionName": "8.59",
+  "sha256": "3775abc007c49dded69568f19822081628165221b8a6cd449143f5e8db0f1b30",
+  "notes": "Butter-smooth Details Up/Down scrolling (SmoothFocusScrollView with Apple fluid deceleration curve \u2014 moving Up from Seasons always returns smoothly to Play/Continue, moving Down glides right to Seasons + Episodes) \u00b7 Updated Liquid Glass long-press popup on Search, More Like This, and Collections (side-by-side Like/Dislike, My List, Mark as Watched, Details) \u00b7 Live TV / Sports Hub top bar now shrinks smoothly on scroll just like Home, TV Shows, Movies, and My List \u00b7 Full 1-to-1 Sports Hub, Match Center (pitch + player/team dossiers), Live TV, Multi-View, and X-Ray parity across Asraf TV and Farzie TV",
+  "apk": "https://raw.githubusercontent.com/abhiasraf/farzie-tv-updates/main/asraf/AsrafTV-8.59.apk"
 }
