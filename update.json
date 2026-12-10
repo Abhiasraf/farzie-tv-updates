@@ -1,7 +1,7 @@
 {
-  "versionCode": 72,
-  "versionName": "6.20",
-  "sha256": "d0742cca339ca0d1117f55fa4732787ac4dd0255f1ebf5c37b0633cfb63663f4",
-  "notes": "Visual & D-pad polish: Sports Hub hides the hero cleanly on empty days instead of leaving the previous sport's match focusable \u00b7 Cricket team crests automatically fall back to crisp country flags when an ESPN logo 404s \u00b7 Recently Aired cards now show clean episode info (S \u00b7 E \u00b7 Date) instead of an AI rationale prefix",
-  "apk": "https://raw.githubusercontent.com/abhiasraf/farzie-tv-updates/main/apk/FarzieTV-6.20.apk"
+  "versionCode": 73,
+  "versionName": "6.21",
+  "sha256": "006215d634bdcf902db3ddd7f3293ac116f1a78d6f1f1141017d46a56a56d85a",
+  "notes": "Redesigned Cinematic Details screen: full-bleed hero artwork (no murky box), warm uppercase kicker, clean single-line editorial metadata, luminous white Play/Continue pill, and sleek dark obsidian key-value info card \u00b7 Smooth auto-scroll when pressing Down to Seasons so the Episodes row glides right into view \u00b7 Deterministic fast D-pad horizontal scrolling across episodes & seasons (no dropped focus or jank) \u00b7 Full 1-to-1 Live TV, Sports Hub, Multi-View, and MagPortal parity across Asraf TV and Farzie TV",
+  "apk": "https://raw.githubusercontent.com/abhiasraf/farzie-tv-updates/main/apk/FarzieTV-6.21.apk"
 }
