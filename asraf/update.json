@@ -1,7 +1,7 @@
 {
-  "versionCode": 167,
-  "versionName": "8.60",
-  "sha256": "b2dbc667c81f73d5bb8bee1bf2a9194ab71d2d7a7d2b6777fab4a11b1ba5b2cb",
-  "notes": "Smooth new Apple-TV-style motion across the whole app — cards, buttons and tiles lift and settle with natural spring physics instead of stiff animations · Tactile feedback: items gently press in when you select them · Posters subtly zoom inside their frame as they focus, for real depth · Focus stays rock-solid and glitch-free when you scroll quickly across rows · Pop-up menus and the Profile menu now spring open cleanly · Richer Liquid Glass info card on show & movie pages (rating, genre, release, status, language, runtime) · Cleaner poster labels on shows & movies — the title now blends into the artwork instead of sitting in a dark box",
-  "apk": "https://raw.githubusercontent.com/abhiasraf/farzie-tv-updates/main/asraf/AsrafTV-8.60.apk"
+  "versionCode": 171,
+  "versionName": "8.64",
+  "sha256": "647ebf4c367499821934a00595a07c3a8215180bfd487e90ac4af3f0dd481ee2",
+  "notes": "All-New Broadcast Cricket Scorecard: floodlit stadium backdrop, adaptive 2-innings T20/ODI & 4-innings Test Match Summary with Match Insights & Game Stats Ribbon, click any innings for Sky Sports-style Batting & Bowling (pure-white not-out strips & Fall of Wickets ribbon), Partnerships & Key Milestones, and Head-to-Head Manhattan & Worm comparison \u00b7 Redesigned All Channels (IPTV) Hub: 3-column Obsidian Liquid Glass layout built for zero-EPG channels with Categories & By-Account browsing, live Sports Hub score badges, 16:9 Live Preview with real-time resolution/FPS telemetry, and 1-click Switch Source pills \u00b7 Upgraded Fullscreen Live Player: press Left for the translucent Quick-Zap Channel Drawer and OK for the new Broadcast Dock \u00b7 New 2-Stream Dual Multi-View (shared across All Channels & Sports Hub): Chromecast-tuned 65/35 Focus Split with Quick Swap + Pick Channel, 50/50 Split toggle, Swap Screens, and Change Left / Change Right controls \u00b7 Smarter auto-failover & source sync: skips cool-off/busy accounts and NO MATCH placeholders first so streams open faster, plus ApneTV & torrent source improvements",
+  "apk": "https://raw.githubusercontent.com/abhiasraf/farzie-tv-updates/main/asraf/AsrafTV-8.64.apk"
 }
