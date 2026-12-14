@@ -1,7 +1,7 @@
 {
-  "versionCode": 173,
-  "versionName": "8.66",
-  "sha256": "d3d36bb0d24aee7d435b3207b48f01913b72cb5944a1d7c4f357d1d400250c81",
-  "notes": "New MovieBaaz native 1080p/720p Cloudflare R2 source for Bangla, Bollywood & South Indian movies \u00b7 New YouTube Bangla full-video resolver for Bangla natoks & telefilms with the full Liquid Glass player HUD (Quality, Subtitles & Speed picker sheets, high-contrast Play/Pause, live scrub bar & Continue Watching resume) \u00b7 Much faster, smarter Search: fixed 15s deadlock & UI freeze, added South-Asian phonetic matching (e.g. bhoot bangla -> Bhooth Bangla), smooth D-pad UP from results to Recents, and automatic poster/YouTube thumbnail fallbacks \u00b7 Fixed manual Source Switcher overrides, blocked fake preview streams, and fixed Continue Watching removal focus bounce",
-  "apk": "https://raw.githubusercontent.com/abhiasraf/farzie-tv-updates/main/asraf/AsrafTV-8.66.apk"
+  "versionCode": 174,
+  "versionName": "8.67",
+  "sha256": "6fe3a777fa3aad4b82718bf04866ff266d9c88c15fda1de90dd903cef042e8c4",
+  "notes": "New Trending Bangla Telefilms row on the TV Shows tab (full-length YouTube telefilms only \u2014 no Prank King, serial episodes, or religious channels) with full native Details & Liquid Glass playback \u00b7 Official-channel-only YouTube telefilm fallback in Search (finds Bangla telefilms not on TMDB while blocking random reuploads) \u00b7 Fresher AI Picks: saved picks show instantly on open and auto-refresh in the background every 2 hours (30 min after Watch History/My List changes, 10 min after Like/Dislike)",
+  "apk": "https://raw.githubusercontent.com/abhiasraf/farzie-tv-updates/main/asraf/AsrafTV-8.67.apk"
 }

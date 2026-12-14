@@ -1,7 +1,7 @@
 {
-  "versionCode": 87,
-  "versionName": "6.35",
-  "sha256": "ea3692db104bba129caee6b0ad9708613e4c9582084abe8c32cd1615ad16d612",
-  "notes": "New MovieBaaz native 1080p/720p Cloudflare R2 source for Bangla, Bollywood & South Indian movies \u00b7 New YouTube Bangla full-video resolver for Bangla natoks & telefilms with the full Liquid Glass player HUD (Quality, Subtitles & Speed picker sheets, high-contrast Play/Pause, live scrub bar & Continue Watching resume) \u00b7 Much faster, smarter Search: fixed 15s deadlock & UI freeze, added South-Asian phonetic matching (e.g. bhoot bangla -> Bhooth Bangla), smooth D-pad UP from results to Recents, and automatic poster/YouTube thumbnail fallbacks \u00b7 Fixed manual Source Switcher overrides, blocked fake preview streams, and fixed Continue Watching removal focus bounce \u00b7 Polished Rosy menu button alignment & focus",
-  "apk": "https://raw.githubusercontent.com/abhiasraf/farzie-tv-updates/main/apk/FarzieTV-6.35.apk"
+  "versionCode": 88,
+  "versionName": "6.36",
+  "sha256": "9d82f7b7d238c5ff8311339ca797e9b5c60000f20833ccaede5433e32207c5ac",
+  "notes": "New Trending Bangla Telefilms row on the TV Shows tab (full-length YouTube telefilms only \u2014 no Prank King, serial episodes, or religious channels) with full native Details & Liquid Glass playback \u00b7 Official-channel-only YouTube telefilm fallback in Search (finds Bangla telefilms not on TMDB while blocking random reuploads) \u00b7 Fresher AI Picks: saved picks show instantly on open and auto-refresh in the background every 2 hours (30 min after Watch History/My List changes, 10 min after Like/Dislike)",
+  "apk": "https://raw.githubusercontent.com/abhiasraf/farzie-tv-updates/main/apk/FarzieTV-6.36.apk"
 }
