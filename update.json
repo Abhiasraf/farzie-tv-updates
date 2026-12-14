@@ -1,7 +1,7 @@
 {
-  "versionCode": 88,
-  "versionName": "6.36",
-  "sha256": "9d82f7b7d238c5ff8311339ca797e9b5c60000f20833ccaede5433e32207c5ac",
-  "notes": "New Trending Bangla Telefilms row on the TV Shows tab (full-length YouTube telefilms only \u2014 no Prank King, serial episodes, or religious channels) with full native Details & Liquid Glass playback \u00b7 Official-channel-only YouTube telefilm fallback in Search (finds Bangla telefilms not on TMDB while blocking random reuploads) \u00b7 Fresher AI Picks: saved picks show instantly on open and auto-refresh in the background every 2 hours (30 min after Watch History/My List changes, 10 min after Like/Dislike)",
-  "apk": "https://raw.githubusercontent.com/abhiasraf/farzie-tv-updates/main/apk/FarzieTV-6.36.apk"
+  "versionCode": 89,
+  "versionName": "6.37",
+  "sha256": "d1d776ac86e563f18cb97c831f608fca357a0438f7017eb31829b30f7d882e22",
+  "notes": "Updated Android TV launcher banner & icon to the new F\u2665 Farzie TV logo \u00b7 New Trending Bangla Telefilms row on the TV Shows tab (full-length YouTube telefilms only \u2014 no Prank King, serial episodes, or religious channels) with native Details & Liquid Glass playback \u00b7 Official-channel-only YouTube telefilm fallback in Search \u00b7 Fresher AI Picks (auto-refreshes every 2 hours in the background) & updated What's New notes",
+  "apk": "https://raw.githubusercontent.com/abhiasraf/farzie-tv-updates/main/apk/FarzieTV-6.37.apk"
 }
