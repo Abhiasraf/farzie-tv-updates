@@ -1,7 +1,7 @@
 {
-  "versionCode": 86,
-  "versionName": "6.34",
-  "sha256": "780690dc4bcc51cd2392495ae2d9ed12218e92b5446ccd0b90e7fe12f0f9b094",
-  "notes": "18 new native direct-API sources with 6-way concurrent racing, deep stream probing, and always-on DoH for much faster starts \u00b7 Smoother Chromecast playback with OkHttp HTTP/2 streaming, WifiLock, larger HLS buffer, conservative ABR (no 1080p/720p stutter), and native-first failover \u00b7 Much faster app cold start and show page loading \u00b7 IST air-date handling for Indian shows so newly aired episodes appear right away, fixed Up Next on caught-up shows, direct D-pad down to episodes, and cleaner season tabs \u00b7 Expanded subtitle providers (OpenSubtitles & SubtitleCat)",
-  "apk": "https://raw.githubusercontent.com/abhiasraf/farzie-tv-updates/main/apk/FarzieTV-6.34.apk"
+  "versionCode": 87,
+  "versionName": "6.35",
+  "sha256": "ea3692db104bba129caee6b0ad9708613e4c9582084abe8c32cd1615ad16d612",
+  "notes": "New MovieBaaz native 1080p/720p Cloudflare R2 source for Bangla, Bollywood & South Indian movies \u00b7 New YouTube Bangla full-video resolver for Bangla natoks & telefilms with the full Liquid Glass player HUD (Quality, Subtitles & Speed picker sheets, high-contrast Play/Pause, live scrub bar & Continue Watching resume) \u00b7 Much faster, smarter Search: fixed 15s deadlock & UI freeze, added South-Asian phonetic matching (e.g. bhoot bangla -> Bhooth Bangla), smooth D-pad UP from results to Recents, and automatic poster/YouTube thumbnail fallbacks \u00b7 Fixed manual Source Switcher overrides, blocked fake preview streams, and fixed Continue Watching removal focus bounce \u00b7 Polished Rosy menu button alignment & focus",
+  "apk": "https://raw.githubusercontent.com/abhiasraf/farzie-tv-updates/main/apk/FarzieTV-6.35.apk"
 }
