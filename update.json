@@ -1,7 +1,7 @@
 {
-  "versionCode": 76,
-  "versionName": "6.24",
-  "sha256": "afbb69a37fc6e51ee406792c60c0384dd6954921a4a4f02f90b5250d6b3658bf",
-  "notes": "All-New Broadcast Cricket Scorecard: floodlit stadium backdrop, adaptive 2-innings T20/ODI & 4-innings Test Match Summary with Match Insights & Game Stats Ribbon, click any innings for Sky Sports-style Batting & Bowling (pure-white not-out strips & Fall of Wickets ribbon), Partnerships & Key Milestones, and Head-to-Head Manhattan & Worm comparison \u00b7 Redesigned All Channels (IPTV) Hub: 3-column Obsidian Liquid Glass layout built for zero-EPG channels with Categories & By-Account browsing, live Sports Hub score badges, 16:9 Live Preview with real-time resolution/FPS telemetry, and 1-click Switch Source pills \u00b7 Upgraded Fullscreen Live Player: press Left for the translucent Quick-Zap Channel Drawer and OK for the new Broadcast Dock \u00b7 New 2-Stream Dual Multi-View (shared across All Channels & Sports Hub): Chromecast-tuned 65/35 Focus Split with Quick Swap + Pick Channel, 50/50 Split toggle, Swap Screens, and Change Left / Change Right controls \u00b7 Smarter auto-failover & source sync: skips cool-off/busy accounts and NO MATCH placeholders first so streams open faster, plus ApneTV & torrent source improvements",
-  "apk": "https://raw.githubusercontent.com/abhiasraf/farzie-tv-updates/main/apk/FarzieTV-6.24.apk"
+  "versionCode": 77,
+  "versionName": "6.25",
+  "sha256": "cdfdd3869cef1e2b95276e7d8dabe2cb5f065d3ace57615433c657ae1fbb8a74",
+  "notes": "Movies & shows that kept dropping the stream or failing to play now play reliably in the built-in player \u00b7 Completely rebuilt Search: find Bollywood, Bengali & Asian movies and shows by just the first few letters \u2014 many more results, the right title first, and the junk/duplicate-season clutter removed \u00b7 Shows now appear as one series card instead of a wall of seasons \u00b7 Fresh F\u2665 Farzie logo",
+  "apk": "https://raw.githubusercontent.com/abhiasraf/farzie-tv-updates/main/apk/FarzieTV-6.25.apk"
 }
