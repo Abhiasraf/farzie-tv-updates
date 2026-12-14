@@ -1,7 +1,7 @@
 {
-  "versionCode": 171,
-  "versionName": "8.64",
-  "sha256": "647ebf4c367499821934a00595a07c3a8215180bfd487e90ac4af3f0dd481ee2",
-  "notes": "All-New Broadcast Cricket Scorecard: floodlit stadium backdrop, adaptive 2-innings T20/ODI & 4-innings Test Match Summary with Match Insights & Game Stats Ribbon, click any innings for Sky Sports-style Batting & Bowling (pure-white not-out strips & Fall of Wickets ribbon), Partnerships & Key Milestones, and Head-to-Head Manhattan & Worm comparison \u00b7 Redesigned All Channels (IPTV) Hub: 3-column Obsidian Liquid Glass layout built for zero-EPG channels with Categories & By-Account browsing, live Sports Hub score badges, 16:9 Live Preview with real-time resolution/FPS telemetry, and 1-click Switch Source pills \u00b7 Upgraded Fullscreen Live Player: press Left for the translucent Quick-Zap Channel Drawer and OK for the new Broadcast Dock \u00b7 New 2-Stream Dual Multi-View (shared across All Channels & Sports Hub): Chromecast-tuned 65/35 Focus Split with Quick Swap + Pick Channel, 50/50 Split toggle, Swap Screens, and Change Left / Change Right controls \u00b7 Smarter auto-failover & source sync: skips cool-off/busy accounts and NO MATCH placeholders first so streams open faster, plus ApneTV & torrent source improvements",
-  "apk": "https://raw.githubusercontent.com/abhiasraf/farzie-tv-updates/main/asraf/AsrafTV-8.64.apk"
+  "versionCode": 172,
+  "versionName": "8.65",
+  "sha256": "0d59ad75c79dd6b9a2a2022ea481a8c509e2df35719a0989b3ebecc3faa4acd8",
+  "notes": "18 new native direct-API sources with 6-way concurrent racing, deep stream probing, and always-on DoH for much faster starts \u00b7 Smoother Chromecast playback with OkHttp HTTP/2 streaming, WifiLock, larger HLS buffer, conservative ABR (no 1080p/720p stutter), and native-first failover \u00b7 Much faster app cold start and show page loading \u00b7 IST air-date handling for Indian shows so newly aired episodes appear right away, fixed Up Next on caught-up shows, direct D-pad down to episodes, and cleaner season tabs \u00b7 Expanded subtitle providers (OpenSubtitles & SubtitleCat) \u00b7 Includes rebuilt search & playback reliability fixes",
+  "apk": "https://raw.githubusercontent.com/abhiasraf/farzie-tv-updates/main/asraf/AsrafTV-8.65.apk"
 }

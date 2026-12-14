@@ -1,7 +1,7 @@
 {
-  "versionCode": 77,
-  "versionName": "6.25",
-  "sha256": "cdfdd3869cef1e2b95276e7d8dabe2cb5f065d3ace57615433c657ae1fbb8a74",
-  "notes": "Movies & shows that kept dropping the stream or failing to play now play reliably in the built-in player \u00b7 Completely rebuilt Search: find Bollywood, Bengali & Asian movies and shows by just the first few letters \u2014 many more results, the right title first, and the junk/duplicate-season clutter removed \u00b7 Shows now appear as one series card instead of a wall of seasons \u00b7 Fresh F\u2665 Farzie logo",
-  "apk": "https://raw.githubusercontent.com/abhiasraf/farzie-tv-updates/main/apk/FarzieTV-6.25.apk"
+  "versionCode": 86,
+  "versionName": "6.34",
+  "sha256": "780690dc4bcc51cd2392495ae2d9ed12218e92b5446ccd0b90e7fe12f0f9b094",
+  "notes": "18 new native direct-API sources with 6-way concurrent racing, deep stream probing, and always-on DoH for much faster starts \u00b7 Smoother Chromecast playback with OkHttp HTTP/2 streaming, WifiLock, larger HLS buffer, conservative ABR (no 1080p/720p stutter), and native-first failover \u00b7 Much faster app cold start and show page loading \u00b7 IST air-date handling for Indian shows so newly aired episodes appear right away, fixed Up Next on caught-up shows, direct D-pad down to episodes, and cleaner season tabs \u00b7 Expanded subtitle providers (OpenSubtitles & SubtitleCat)",
+  "apk": "https://raw.githubusercontent.com/abhiasraf/farzie-tv-updates/main/apk/FarzieTV-6.34.apk"
 }
