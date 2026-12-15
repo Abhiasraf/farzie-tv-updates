@@ -1,7 +1,7 @@
 {
-  "versionCode": 175,
-  "versionName": "8.68",
-  "sha256": "b131c598133c6619f39219e270cd48b9f0f0f10a0864e4e4a55949f69dd388cf",
-  "notes": "Redesigned Apple TV+ Obsidian Liquid Glass Details screen: unobstructed cast backdrop, single-line metadata, borderless Season tabs, fixed-height episode cards (zero Cast & Crew shifting) with unmistakable focus border + Play/Resume pill, and About info cards below \u00b7 New 15-minute ambient screensaver + keep-awake mode so Chromecast never sleeps into unwanted TV standby menus \u00b7 Full streaming & Chromecast HD stability overhaul (WAKE_LOCK WifiLock, 32 MB RAM cap, >1920px H.264 auto-hop, fixed Filmu/MovieBaaz/Abibli/Servers/Subtitles, safer torrents, Live TV fixes, eliminated Home/AI Picks deadlocks & full IST air-date support)",
-  "apk": "https://raw.githubusercontent.com/abhiasraf/farzie-tv-updates/main/asraf/AsrafTV-8.68.apk"
+  "versionCode": 176,
+  "versionName": "8.69",
+  "sha256": "9b242d32c9c33abb1638297146f4ca4826217efeb26b9865a7c0b9e40bdbe8f7",
+  "notes": "Live TV overhaul: added always-visible D-pad Search bar in All Channels across all IPTV accounts \u00b7 Smoother Live TV playback on Chromecast HD (OkHttp HTTP/2 + DoH, WifiLock, larger 10\u201330s jitter buffer, conservative ABR & steady HDMI frame rate) \u00b7 Fixed Turkish S\u00fcper Lig & international match channel matching (TR beIN Sports 1\u20134 & US beIN Sports) \u00b7 Redesigned Apple TV+ Details screen & 15-minute ambient screensaver",
+  "apk": "https://raw.githubusercontent.com/abhiasraf/farzie-tv-updates/main/asraf/AsrafTV-8.69.apk"
 }
