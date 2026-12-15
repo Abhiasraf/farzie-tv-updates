@@ -1,7 +1,7 @@
 {
-  "versionCode": 90,
-  "versionName": "6.38",
-  "sha256": "d6b6dae3c009948a8bfee5bd23d8f42ae2b437f54f9a902287599e56eb726d1d",
-  "notes": "Major streaming & Chromecast HD stability overhaul: enabled WAKE_LOCK for real WifiLock playback stability, enforced 32 MB low-RAM buffer cap, instant auto-hop on unsupported >1920px H.264 streams (Live TV & VOD), preserved backup servers during concurrent racing & fixed WebView-to-ExoPlayer handoff \u00b7 Fixed wrong movie/episode matching across Filmu, MovieBaaz, MoviesDrive & regional resolvers, fixed Abibli 15-min cutoff, expired 10-min server cooldowns properly & routed health probes over DoH \u00b7 Faster, cleaner subtitles with encoding & gzip support, tightened YouTube Bangla Telefilms filtering & reduced YouTube player disk writes by 93% \u00b7 Safer torrent streaming (storage-aware size caps, 4K/DV hard-filter on 1080p TVs, instant seek & protected startup cleanup), fixed Live TV favorites/MAG portal bugs, eliminated Home & AI Picks thread-pool deadlocks, full IST air-date support & scrollable What's New",
-  "apk": "https://raw.githubusercontent.com/abhiasraf/farzie-tv-updates/main/apk/FarzieTV-6.38.apk"
+  "versionCode": 91,
+  "versionName": "6.39",
+  "sha256": "e08f1c073ed251715b0d06433dfffe728a7636794183afeb68a2334efe29ba86",
+  "notes": "Redesigned Apple TV+ Obsidian Liquid Glass Details screen: unobstructed cast backdrop, single-line metadata, borderless Season tabs with pink accent, fixed-height episode cards (zero Cast & Crew shifting) with unmistakable focus border + Play/Resume pill, and About info cards below \u00b7 New 15-minute Farzie TV ambient screensaver + keep-awake mode so Chromecast never sleeps into Samsung TV menus \u00b7 Full streaming & Chromecast HD stability overhaul (WAKE_LOCK WifiLock, 32 MB RAM cap, >1920px H.264 auto-hop, fixed Filmu/MovieBaaz/Abibli/Servers/Subtitles, safer torrents, Live TV fixes & deadlock fixes)",
+  "apk": "https://raw.githubusercontent.com/abhiasraf/farzie-tv-updates/main/apk/FarzieTV-6.39.apk"
 }

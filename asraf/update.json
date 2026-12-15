@@ -1,7 +1,7 @@
 {
-  "versionCode": 174,
-  "versionName": "8.67",
-  "sha256": "6fe3a777fa3aad4b82718bf04866ff266d9c88c15fda1de90dd903cef042e8c4",
-  "notes": "New Trending Bangla Telefilms row on the TV Shows tab (full-length YouTube telefilms only \u2014 no Prank King, serial episodes, or religious channels) with full native Details & Liquid Glass playback \u00b7 Official-channel-only YouTube telefilm fallback in Search (finds Bangla telefilms not on TMDB while blocking random reuploads) \u00b7 Fresher AI Picks: saved picks show instantly on open and auto-refresh in the background every 2 hours (30 min after Watch History/My List changes, 10 min after Like/Dislike)",
-  "apk": "https://raw.githubusercontent.com/abhiasraf/farzie-tv-updates/main/asraf/AsrafTV-8.67.apk"
+  "versionCode": 175,
+  "versionName": "8.68",
+  "sha256": "b131c598133c6619f39219e270cd48b9f0f0f10a0864e4e4a55949f69dd388cf",
+  "notes": "Redesigned Apple TV+ Obsidian Liquid Glass Details screen: unobstructed cast backdrop, single-line metadata, borderless Season tabs, fixed-height episode cards (zero Cast & Crew shifting) with unmistakable focus border + Play/Resume pill, and About info cards below \u00b7 New 15-minute ambient screensaver + keep-awake mode so Chromecast never sleeps into unwanted TV standby menus \u00b7 Full streaming & Chromecast HD stability overhaul (WAKE_LOCK WifiLock, 32 MB RAM cap, >1920px H.264 auto-hop, fixed Filmu/MovieBaaz/Abibli/Servers/Subtitles, safer torrents, Live TV fixes, eliminated Home/AI Picks deadlocks & full IST air-date support)",
+  "apk": "https://raw.githubusercontent.com/abhiasraf/farzie-tv-updates/main/asraf/AsrafTV-8.68.apk"
 }
