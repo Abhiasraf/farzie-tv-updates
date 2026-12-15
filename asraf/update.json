@@ -1,7 +1,7 @@
 {
-  "versionCode": 176,
-  "versionName": "8.69",
-  "sha256": "9b242d32c9c33abb1638297146f4ca4826217efeb26b9865a7c0b9e40bdbe8f7",
-  "notes": "Live TV overhaul: added always-visible D-pad Search bar in All Channels across all IPTV accounts \u00b7 Smoother Live TV playback on Chromecast HD (OkHttp HTTP/2 + DoH, WifiLock, larger 10\u201330s jitter buffer, conservative ABR & steady HDMI frame rate) \u00b7 Fixed Turkish S\u00fcper Lig & international match channel matching (TR beIN Sports 1\u20134 & US beIN Sports) \u00b7 Redesigned Apple TV+ Details screen & 15-minute ambient screensaver",
-  "apk": "https://raw.githubusercontent.com/abhiasraf/farzie-tv-updates/main/asraf/AsrafTV-8.69.apk"
+  "versionCode": 177,
+  "versionName": "8.70",
+  "sha256": "fdd3d74e2fa2b856b9652f49ed4e4629131738f5a8ca6cd4750dfd296060681d",
+  "notes": "Integrated Modern TV Launcher screensaver: after 15 minutes of inactivity, Asraf TV launches your Modern TV Launcher ambient video & weather screensaver (with a clean pure-black clock fallback and no movie/show posters) \u00b7 Live TV always-visible D-pad Search bar, anti-stutter playback & S\u00fcper Lig/beIN Sports matching \u00b7 Redesigned Apple TV+ Details screen",
+  "apk": "https://raw.githubusercontent.com/abhiasraf/farzie-tv-updates/main/asraf/AsrafTV-8.70.apk"
 }
