@@ -1,7 +1,7 @@
 {
-  "versionCode": 93,
-  "versionName": "6.41",
-  "sha256": "e0785058c21a05eab729383fde49b765f093c93fa5c1ac4bb7a545b32ad68dad",
-  "notes": "Integrated Modern TV Launcher screensaver: after 15 minutes of inactivity, Farzie TV launches your Modern TV Launcher ambient video & weather screensaver (with a clean pure-black clock fallback and no movie/show posters) \u00b7 Live TV always-visible D-pad Search bar, anti-stutter playback & S\u00fcper Lig/beIN Sports matching \u00b7 Redesigned Apple TV+ Details screen",
-  "apk": "https://raw.githubusercontent.com/abhiasraf/farzie-tv-updates/main/apk/FarzieTV-6.41.apk"
+  "versionCode": 94,
+  "versionName": "6.42",
+  "sha256": "6b4162f546d8dc42ed81300e88fdc0034e0c420c65b93e761baf28246bbfbf2e",
+  "notes": "Fixed Live TV starting account filtering so older built-in accounts properly start disabled \u00b7 Synced fallback IPTV secrets configuration",
+  "apk": "https://raw.githubusercontent.com/abhiasraf/farzie-tv-updates/main/apk/FarzieTV-6.42.apk"
 }

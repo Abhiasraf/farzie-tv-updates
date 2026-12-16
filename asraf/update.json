@@ -1,7 +1,7 @@
 {
-  "versionCode": 177,
-  "versionName": "8.70",
-  "sha256": "fdd3d74e2fa2b856b9652f49ed4e4629131738f5a8ca6cd4750dfd296060681d",
-  "notes": "Integrated Modern TV Launcher screensaver: after 15 minutes of inactivity, Asraf TV launches your Modern TV Launcher ambient video & weather screensaver (with a clean pure-black clock fallback and no movie/show posters) \u00b7 Live TV always-visible D-pad Search bar, anti-stutter playback & S\u00fcper Lig/beIN Sports matching \u00b7 Redesigned Apple TV+ Details screen",
-  "apk": "https://raw.githubusercontent.com/abhiasraf/farzie-tv-updates/main/asraf/AsrafTV-8.70.apk"
+  "versionCode": 178,
+  "versionName": "8.71",
+  "sha256": "5caf2cf00e28b26977d933ecc61c4e2e599ecdd7485c4e6539142200d2c2f61f",
+  "notes": "Enabled Java 8+ core library desugaring for older Android TV compatibility \u00b7 Live TV starting account denylist support synced with Farzie TV",
+  "apk": "https://raw.githubusercontent.com/abhiasraf/farzie-tv-updates/main/asraf/AsrafTV-8.71.apk"
 }
