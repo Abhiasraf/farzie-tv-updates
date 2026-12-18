@@ -1,7 +1,7 @@
 {
-  "versionCode": 94,
-  "versionName": "6.42",
-  "sha256": "6b4162f546d8dc42ed81300e88fdc0034e0c420c65b93e761baf28246bbfbf2e",
-  "notes": "Fixed Live TV starting account filtering so older built-in accounts properly start disabled \u00b7 Synced fallback IPTV secrets configuration",
-  "apk": "https://raw.githubusercontent.com/abhiasraf/farzie-tv-updates/main/apk/FarzieTV-6.42.apk"
+  "versionCode": 95,
+  "versionName": "6.43",
+  "sha256": "a3c86fab67d0c76308679353be0da86bc2afa3c9ba6fe205c55884276f3956f5",
+  "notes": "Fixed Khatron Ke Khiladi native YoDesi/GilliTV playback across all seasons \u00b7 Added soft glittery hero-colored particles across Home, Details, Search & Sports Hub (Chromecast HD low-RAM tuned) \u00b7 Fixed D-pad focus on Update modal, Home top bar, and Switch Source sheet",
+  "apk": "https://raw.githubusercontent.com/abhiasraf/farzie-tv-updates/main/apk/FarzieTV-6.43.apk"
 }

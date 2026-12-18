@@ -1,7 +1,7 @@
 {
-  "versionCode": 178,
-  "versionName": "8.71",
-  "sha256": "5caf2cf00e28b26977d933ecc61c4e2e599ecdd7485c4e6539142200d2c2f61f",
-  "notes": "Enabled Java 8+ core library desugaring for older Android TV compatibility \u00b7 Live TV starting account denylist support synced with Farzie TV",
-  "apk": "https://raw.githubusercontent.com/abhiasraf/farzie-tv-updates/main/asraf/AsrafTV-8.71.apk"
+  "versionCode": 179,
+  "versionName": "8.72",
+  "sha256": "5c84b0b0cc0929b715e18e3c8c1fc9f882907ea17cc670d3c869f2ff3d8b2f37",
+  "notes": "Fixed Khatron Ke Khiladi native YoDesi/GilliTV playback across all seasons \u00b7 Added soft glittery hero-colored particles across Home, Details, Search & Sports Hub (Chromecast HD low-RAM tuned) \u00b7 Fixed D-pad focus on Update modal, Home top bar, and Switch Source sheet",
+  "apk": "https://raw.githubusercontent.com/abhiasraf/farzie-tv-updates/main/asraf/AsrafTV-8.72.apk"
 }
