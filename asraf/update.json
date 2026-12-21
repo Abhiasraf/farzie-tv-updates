@@ -1,7 +1,7 @@
 {
-  "versionCode": 191,
-  "versionName": "8.84",
-  "sha256": "b9069a8b7be054259a9c2d932fca5dd05eb955062f246e823c69c722839fab08",
-  "notes": "HLS-first Live TV playback with automatic TS-only panel memory \u00b7 Fixed TV show season bar D-pad navigation & focus stability \u00b7 New native stream extractors & Cricket broadcast engine \u00b7 Hero-colored glittery atmosphere particles",
-  "apk": "https://raw.githubusercontent.com/abhiasraf/farzie-tv-updates/main/asraf/AsrafTV-8.84.apk"
+  "versionCode": 193,
+  "versionName": "8.86",
+  "sha256": "65aa89782f20cf6d79f0c829616566be1223a44bfd153f5208a454d10cdd3a5d",
+  "notes": "HLS-First Live TV: Prefers .m3u8 streams for continuous playback without 2-5 min dropouts, with automatic TS-only panel memory for instant channel zapping \u00b7 Faster Sports Hub & EPG: Added LiveSportsOnTV, Live-FootballOnTV & BEIN/MY/AU/NZ EPG feeds with a 2.5s shared deadline and 3-thread pool for much faster channel lookups \u00b7 Cricket Broadcast Engine: Upgraded full-screen match controller with interactive pitch canvas, innings overview & side-by-side comparison charts \u00b7 Silky Season D-Pad Navigation: Fixed TV show season bar focus glitches, mid-layout jumps & rapid Left/Right scrolling with symmetric Hero \u2194 Seasons \u2194 Episodes flow \u00b7 More Native Sources: Added Cloudy, HDHub4u, MoviesDrive, MyFlixBD & YoDesi Serial extractors with HLS playlist verification, smarter source failover & 4K torrent preference on capable TVs \u00b7 Visual Polish: Hero-colored glittery atmosphere particles, 15-min ambient screensaver & Live TV quick-launch shortcut",
+  "apk": "https://raw.githubusercontent.com/abhiasraf/farzie-tv-updates/main/asraf/AsrafTV-8.86.apk"
 }
