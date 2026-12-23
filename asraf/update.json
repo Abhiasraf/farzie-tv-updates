@@ -1,7 +1,7 @@
 {
-  "versionCode": 195,
-  "versionName": "8.88",
-  "sha256": "1a79a64797dc43a55a88a52570e75cd07b2b88b6b61627bfe4fda0fd1b767cf5",
-  "notes": "Coming Up in My List: Tracks upcoming episodes for your shows (IST-aware for Indian series) \u00b7 Auto Frame-Rate Matching: Seamless 23.976fps movie & 50/60fps live sports refresh matching (toggle in Profile) \u00b7 Live TV Last-Channel Flip: 1-click \u21c4 Last Channel pill in the Live TV player \u00b7 Search Visual Fix: Clean 4-sided white focus ring on Search cards & crisp top scroll edge",
-  "apk": "https://raw.githubusercontent.com/abhiasraf/farzie-tv-updates/main/asraf/AsrafTV-8.88.apk"
+  "versionCode": 196,
+  "versionName": "8.89",
+  "sha256": "38b754cdef2dac43f48a1d6fc251af338f57a625e9039e1f85a31ff07250ee8a",
+  "notes": "Motion Playbook Polish: 8-Ray AI Thinking Loader pill with emerald checkmark morph, Viewport-Pinned Synchronized Shimmer across loading cards, 3-Layer Glowing Spinner & Liquid Glass Player Toasts, and Split-Flap Live Scoreboard + Magnifying Sport Dock in Web Sports \u00b7 Play (CAM) Enabled: In-cinema movies can now be played directly instead of being blocked \u00b7 Always-On Seamless Auto Frame-Rate Matching (silent, no Profile toggle clutter)",
+  "apk": "https://raw.githubusercontent.com/abhiasraf/farzie-tv-updates/main/asraf/AsrafTV-8.89.apk"
 }

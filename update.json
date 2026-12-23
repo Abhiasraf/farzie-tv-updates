@@ -1,7 +1,7 @@
 {
-  "versionCode": 98,
-  "versionName": "6.46",
-  "sha256": "a1a4362b9f07f61f18a125ff4fad44da088f96b6cd75970dc8f93fb4aa7162d1",
-  "notes": "Automatic Weekly Google Drive Backup & 1-Click Restore (Continue Watching, Watched History, My List & Taste ratings) \u00b7 Coming Up in My List: Tracks upcoming episodes for your shows (IST-aware for Indian series) \u00b7 Auto Frame-Rate Matching: Seamless 23.976fps movie & 50/60fps live sports refresh matching (toggle in Profile) \u00b7 Live TV Last-Channel Flip: 1-click \u21c4 Last Channel pill in the Live TV player \u00b7 Search Visual Fix: Clean 4-sided white focus ring on Search cards & crisp top scroll edge",
-  "apk": "https://raw.githubusercontent.com/abhiasraf/farzie-tv-updates/main/apk/FarzieTV-6.46.apk"
+  "versionCode": 99,
+  "versionName": "6.47",
+  "sha256": "2852c192df2b37a332038c09bd2d75b83a607da856aed0449dc9c34443950a2c",
+  "notes": "Motion Playbook Polish: 8-Ray AI Thinking Loader pill with emerald checkmark morph, Viewport-Pinned Synchronized Shimmer across loading cards, 3-Layer Glowing Spinner & Liquid Glass Player Toasts, and Split-Flap Live Scoreboard + Magnifying Sport Dock in Web Sports \u00b7 Play (CAM) Enabled: In-cinema movies can now be played directly instead of being blocked \u00b7 Always-On Seamless Auto Frame-Rate Matching (silent, no Profile toggle clutter) \u00b7 Automatic Weekly Google Drive Backup & 1-Click Restore",
+  "apk": "https://raw.githubusercontent.com/abhiasraf/farzie-tv-updates/main/apk/FarzieTV-6.47.apk"
 }
