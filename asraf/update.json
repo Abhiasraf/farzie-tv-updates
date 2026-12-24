@@ -1,7 +1,7 @@
 {
-  "versionCode": 197,
-  "versionName": "8.90",
-  "sha256": "e22e8fdf699126b981c4b13d603d67aaa1314978eac7c59bf11cf06b4c80052d",
-  "notes": "Always-On 3-TV Home Web Bridge: Asraf TV now silently connects to your private web app so all 3 home TVs serve as a residential-IP stream pool (Kaizoku 4K, Youplex, VidRock, VidNest) with automatic reboot recovery and zero UI clutter.",
-  "apk": "https://raw.githubusercontent.com/abhiasraf/farzie-tv-updates/main/asraf/AsrafTV-8.90.apk"
+  "versionCode": 198,
+  "versionName": "8.91",
+  "sha256": "123d01feeed7e9eacb46b7e01d0fd93735f49f8dae7f1e914b347d24d1ad75b2",
+  "notes": "Expanded 3-TV Home Web Bridge: now runs all 20+ Asraf TV direct zero-ad resolvers (Kaizoku, all 10 AggregatorStreams, BrodyStreams, GilliTV/YoDesi, and Einthusan) in parallel for instant native Safari playback on iPhone & Mac.",
+  "apk": "https://raw.githubusercontent.com/abhiasraf/farzie-tv-updates/main/asraf/AsrafTV-8.91.apk"
 }
