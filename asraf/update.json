@@ -1,7 +1,7 @@
 {
-  "versionCode": 196,
-  "versionName": "8.89",
-  "sha256": "38b754cdef2dac43f48a1d6fc251af338f57a625e9039e1f85a31ff07250ee8a",
-  "notes": "Motion Playbook Polish: 8-Ray AI Thinking Loader pill with emerald checkmark morph, Viewport-Pinned Synchronized Shimmer across loading cards, 3-Layer Glowing Spinner & Liquid Glass Player Toasts, and Split-Flap Live Scoreboard + Magnifying Sport Dock in Web Sports \u00b7 Play (CAM) Enabled: In-cinema movies can now be played directly instead of being blocked \u00b7 Always-On Seamless Auto Frame-Rate Matching (silent, no Profile toggle clutter)",
-  "apk": "https://raw.githubusercontent.com/abhiasraf/farzie-tv-updates/main/asraf/AsrafTV-8.89.apk"
+  "versionCode": 197,
+  "versionName": "8.90",
+  "sha256": "e22e8fdf699126b981c4b13d603d67aaa1314978eac7c59bf11cf06b4c80052d",
+  "notes": "Always-On 3-TV Home Web Bridge: Asraf TV now silently connects to your private web app so all 3 home TVs serve as a residential-IP stream pool (Kaizoku 4K, Youplex, VidRock, VidNest) with automatic reboot recovery and zero UI clutter.",
+  "apk": "https://raw.githubusercontent.com/abhiasraf/farzie-tv-updates/main/asraf/AsrafTV-8.90.apk"
 }
