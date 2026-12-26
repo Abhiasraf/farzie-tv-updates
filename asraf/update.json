@@ -1,7 +1,7 @@
 {
-  "versionCode": 200,
-  "versionName": "8.93",
-  "sha256": "2edaac540d087f9632ce38a198a54f933564a0c043a1e00c25d060357067282b",
-  "notes": "Next Episode button in TV show players (including Torrent playback) · Modernized Liquid Glass player loading screen · Added 4Movie direct HLS resolver + 12 new FMHY servers · Strict Einthusan title/year matching & hscow.com fallback demotion · Fixed Continue Watching 90% completion, screen jump on Like/Dislike/Watched, fast horizontal scroll focus lock, and TMDB alternative-title search.",
-  "apk": "https://raw.githubusercontent.com/abhiasraf/farzie-tv-updates/main/asraf/AsrafTV-8.93.apk"
+  "versionCode": 201,
+  "versionName": "8.94",
+  "sha256": "041bf0959c1e273e4c118d504982676b0f635b7865b24d6aeba4d35e7ac8b10d",
+  "notes": "Trending Shows & Trending Movies This Week now display 20 titles (Top 20 · This Week).",
+  "apk": "https://raw.githubusercontent.com/abhiasraf/farzie-tv-updates/main/asraf/AsrafTV-8.94.apk"
 }
