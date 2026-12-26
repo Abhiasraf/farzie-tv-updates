@@ -25,7 +25,20 @@
     "https://reeflix.st/watch/tv/{id}?season={s}&episode={e}",
     "https://lightflix.app/en/watch/tv/{id}-{s}-{e}",
     "https://web.nxsha.app/watch/tv/{id}/{s}/{e}",
-    "https://nxsha.space/watch/tv/{id}/{s}/{e}"
+    "https://nxsha.space/watch/tv/{id}/{s}/{e}",
+    "https://4movie.in/tv/{id}?season={s}&episode={e}",
+    "https://player.vidmario.net/embed/tv/{id}/{s}/{e}?autoPlay=true",
+    "https://sweetfox.st/watch/tv/{id}/{s}/{e}",
+    "https://www.movy.sc/tv/{id}/{s}/{e}",
+    "https://anicine.live/watch/tv/{id}?season={s}&episode={e}",
+    "https://sleepy.lat/watch/tv/{id}/{s}/{e}",
+    "https://cuebox.tv/watch/tv/{id}?season={s}&episode={e}",
+    "https://vidbox.ac/watch/tv/{id}?season={s}&episode={e}",
+    "https://www.greyboxtv.stream/tv/{id}?season={s}&episode={e}",
+    "https://hivex.stream/watch/tv/{id}?season={s}&episode={e}",
+    "https://cinebytv.com/tv/{id}?season={s}&episode={e}",
+    "https://meowly.qzz.io/watch/tv/{id}?season={s}&episode={e}",
+    "https://movi47.site/tv/{id}/{s}/{e}"
   ],
   "movie": [
     "https://player.vidqueen.st/embed/movie/{id}?autoPlay=true",
@@ -55,7 +68,20 @@
     "https://cinefork.net/media/tmdb-movie-{id}-x",
     "https://aether.st/media/tmdb-movie-{id}-x",
     "https://web.nxsha.app/watch/movie/{id}",
-    "https://nxsha.space/watch/movie/{id}"
+    "https://nxsha.space/watch/movie/{id}",
+    "https://4movie.in/movie/{id}",
+    "https://player.vidmario.net/embed/movie/{id}?autoPlay=true",
+    "https://sweetfox.st/watch/movie/{id}",
+    "https://www.movy.sc/movie/{id}",
+    "https://anicine.live/watch/movie/{id}",
+    "https://sleepy.lat/watch/movie/{id}",
+    "https://cuebox.tv/watch/movie/{id}",
+    "https://vidbox.ac/watch/movie/{id}",
+    "https://www.greyboxtv.stream/movie/{id}",
+    "https://hivex.stream/watch/movie/{id}",
+    "https://cinebytv.com/movie/{id}",
+    "https://meowly.qzz.io/watch/movie/{id}",
+    "https://movi47.site/movie/{id}"
   ],
   "hints": {
     "tv:85518": "zoryva.me,7movies.ws,vidrock.net,web.nxsha.app",

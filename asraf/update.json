@@ -1,7 +1,7 @@
 {
-  "versionCode": 199,
-  "versionName": "8.92",
-  "sha256": "e2b34284e23b429d982c305118423fb0e2e7b3f6eac7ca046c326c50bdbf61c7",
-  "notes": "IPTV Live Relay on 3-TV Home Bridge: Asraf TV now relays live IPTV HLS manifests & video segments over your residential Wi-Fi IP so Live TV (Sports Hub + All 459 IPTV accounts) streams natively in Safari on iPhone & Mac.",
-  "apk": "https://raw.githubusercontent.com/abhiasraf/farzie-tv-updates/main/asraf/AsrafTV-8.92.apk"
+  "versionCode": 200,
+  "versionName": "8.93",
+  "sha256": "2edaac540d087f9632ce38a198a54f933564a0c043a1e00c25d060357067282b",
+  "notes": "Next Episode button in TV show players (including Torrent playback) · Modernized Liquid Glass player loading screen · Added 4Movie direct HLS resolver + 12 new FMHY servers · Strict Einthusan title/year matching & hscow.com fallback demotion · Fixed Continue Watching 90% completion, screen jump on Like/Dislike/Watched, fast horizontal scroll focus lock, and TMDB alternative-title search.",
+  "apk": "https://raw.githubusercontent.com/abhiasraf/farzie-tv-updates/main/asraf/AsrafTV-8.93.apk"
 }

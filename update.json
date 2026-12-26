@@ -1,7 +1,7 @@
 {
-  "versionCode": 99,
-  "versionName": "6.47",
-  "sha256": "2852c192df2b37a332038c09bd2d75b83a607da856aed0449dc9c34443950a2c",
-  "notes": "Motion Playbook Polish: 8-Ray AI Thinking Loader pill with emerald checkmark morph, Viewport-Pinned Synchronized Shimmer across loading cards, 3-Layer Glowing Spinner & Liquid Glass Player Toasts, and Split-Flap Live Scoreboard + Magnifying Sport Dock in Web Sports \u00b7 Play (CAM) Enabled: In-cinema movies can now be played directly instead of being blocked \u00b7 Always-On Seamless Auto Frame-Rate Matching (silent, no Profile toggle clutter) \u00b7 Automatic Weekly Google Drive Backup & 1-Click Restore",
-  "apk": "https://raw.githubusercontent.com/abhiasraf/farzie-tv-updates/main/apk/FarzieTV-6.47.apk"
+  "versionCode": 100,
+  "versionName": "6.48",
+  "sha256": "5401f069d46cc0c36c7580a6e20f79b0e5d9492ee713d4e0c52a2f3e9e0f8717",
+  "notes": "Next Episode button in TV show players (including Torrent playback) · Modernized Liquid Glass player loading screen · Added 4Movie direct HLS resolver + 12 new FMHY servers · Strict Einthusan title/year matching & hscow.com fallback demotion · Fixed Continue Watching 90% completion, screen jump on Like/Dislike/Watched, fast horizontal scroll focus lock, and TMDB alternative-title search.",
+  "apk": "https://raw.githubusercontent.com/abhiasraf/farzie-tv-updates/main/apk/FarzieTV-6.48.apk"
 }
