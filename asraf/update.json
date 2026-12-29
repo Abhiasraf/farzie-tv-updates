@@ -1,7 +1,7 @@
 {
-  "versionCode": 201,
-  "versionName": "8.94",
-  "sha256": "041bf0959c1e273e4c118d504982676b0f635b7865b24d6aeba4d35e7ac8b10d",
-  "notes": "Trending Shows & Trending Movies This Week now display 20 titles (Top 20 · This Week).",
-  "apk": "https://raw.githubusercontent.com/abhiasraf/farzie-tv-updates/main/asraf/AsrafTV-8.94.apk"
+  "versionCode": 202,
+  "versionName": "8.95",
+  "sha256": "edccf62f579255e255b2226c342b86a73f7d2eb9c588fb8cfdf5fd2d28a763eb",
+  "notes": "Fixed Live TV fullscreen top bar overlap and fast round-robin Cricket & Sports stream failover with on-screen connecting status.",
+  "apk": "https://raw.githubusercontent.com/abhiasraf/farzie-tv-updates/main/asraf/AsrafTV-8.95.apk"
 }
