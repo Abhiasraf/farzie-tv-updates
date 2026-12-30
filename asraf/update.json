@@ -3,5 +3,5 @@
   "versionName": "8.95",
   "sha256": "4c3fe71bbf45681d5339c03bf9db3661af10aebaa6bd0bbb19238018f101e76b",
   "notes": "Fixed Live TV fullscreen top bar overlap and fast round-robin Cricket & Sports stream failover with on-screen connecting status.",
-  "apk": "https://raw.githubusercontent.com/abhiasraf/farzie-tv-updates/main/asraf/AsrafTV-8.95.apk"
+  "apk": "https://raw.githubusercontent.com/abhiasraf/farzie-tv-updates/0a98533/asraf/AsrafTV-8.95.apk"
 }
